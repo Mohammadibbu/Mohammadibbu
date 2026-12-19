@@ -1,190 +1,172 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Muhamed%20Ibrahim&fontSize=55&fontColor=ffffff&color=0:0f172a,50:2563eb,100:06b6d4&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Explorer%20%7C%20Open%20Source%20Learner&descAlignY=55&descSize=18"/>
+<!-- HERO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:0B1120,50:1E293B,100:0F172A&text=MUHAMED%20IBRAHIM&fontSize=46&fontColor=F8FAFC&fontAlignY=40&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20SYSTEMS%20AUTOMATION%20%E2%80%A2%20APPLIED%20AI&descAlignY=63&descSize=15&descColor=38BDF8&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Modern+Web+Applications;React+%7C+Node.js+%7C+Python;AI+Enthusiast;Turning+Ideas+Into+Real+Projects" />
+<!-- SUBTLE TYPING TAGLINE -->
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=94A3B8&center=true&vCenter=true&width=700&lines=Architecting+resilient+web+apps+%26+automated+data+pipelines.;React+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+C%23+.NET;Turning+complex+manual+workflows+into+clean%2C+scalable+software." alt="Typing SVG" />
 
 <br/>
 
-<a href="https://ibbu-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/muhamed-ibrahim-s-62994b243">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Mohammadibbu">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://drive.google.com/file/d/1CYbQRafDZwhpwl63Seu9x6sXuBq7jqM_/view">
-  <img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Mohammadibbu&label=Profile%20Views&color=2563eb&style=for-the-badge"/>
+<!-- UNIFIED PILL NAVIGATION -->
+<a href="https://ibbu-portfolio.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhamed-ibrahim-s-62994b243"><img src="https://img.shields.io/badge/LINKEDIN-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="https://github.com/Mohammadibbu"><img src="https://img.shields.io/badge/GITHUB-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
+<a href="https://drive.google.com/file/d/1CYbQRafDZwhpwl63Seu9x6sXuBq7jqM_/view"><img src="https://img.shields.io/badge/RESUME-38BDF8?style=for-the-badge&logo=read-the-docs&logoColor=0B1120" alt="Resume"/></a>
 
 </div>
 
 <br/>
 
-## 🚀 About Me
-
-```javascript
-const Muhamedibrahim = {
-    role: "Full Stack Developer",
-    location: "India 🇮🇳",
-
-    interests: [
-        "Web Development",
-        "Artificial Intelligence",
-        "Backend Systems",
-        "Open Source"
-    ],
-
-    currentlyLearning: [
-        "Advanced React",
-        "TypeScript",
-        "LLM Applications",
-        "System Design"
-    ],
-
-    motto: "Keep Building. Keep Learning."
-};
-```
-
-<br/>
-
-## ⚡ Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,python,flask,mongodb,mysql,firebase,tailwind,bootstrap,git,github,vscode"/>
-
-</div>
-
-<br/>
-
-## 🌟 Featured Projects
-
+<!-- BENTO GRID: ABOUT & CURRENT FOCUS -->
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌍 MRP Global Traders</h3>
-      <p>Production-ready website for an import-export business with a responsive interface, admin capabilities, and seamless customer communication.</p>
-      <b>Stack:</b> React • TypeScript • Express • Firebase • Tailwind CSS
+    <td width="58%" valign="top">
+      <h3><code>01 // PROFILE</code></h3>
+      <p>
+        Full-stack developer based in <b>Chennai, India</b>, specializing in responsive SaaS interfaces, high-throughput backend APIs, and enterprise workflow automation.
+      </p>
+      <p>
+        Currently building examination data-processing engines and multi-user web platforms, with a strong focus on <b>type safety, query performance, and zero-friction UX</b>.
+      </p>
+      <br/>
+      <code>📍 Chennai, IN</code> &nbsp;•&nbsp; <code>🎓 M.Sc. IT (Univ. of Madras)</code> &nbsp;•&nbsp; <code>⚡ Open to Collaborate</code>
     </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Anime Recommendation Engine</h3>
-      <p>Personalized recommendation system using Machine Learning and cosine similarity to suggest anime titles based on user taste.</p>
-      <b>Stack:</b> Python • Flask • Scikit-Learn • Firebase
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 IBBU AI Chatbot</h3>
-      <p>AI assistant trained on my portfolio to answer questions about my projects, skills, and background in real time.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 PG Result Management System</h3>
-      <p>Backend application for secure and efficient academic result processing.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>❤️ Blood Donor Finder</h3>
-      <p>Helping connect blood donors with people in need through an easy-to-use web platform.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 Security Utilities</h3>
-      <p>A small toolkit including a Password Strength Checker and a Random Password Generator.</p>
+    <td width="42%" valign="top">
+      <h3><code>02 // CURRENTLY BUILDING</code></h3>
+      <ul>
+        <li><b>Applied AI &amp; OCR:</b> Document extraction &amp; forensic image classification pipelines</li>
+        <li><b>Backend Systems:</b> Concurrent SQL transactions, FastAPI services &amp; PDF rendering</li>
+        <li><b>Frontend Craft:</b> Component-driven React + TypeScript UIs with local caching</li>
+        <li><b>Desktop Tooling:</b> Automated legacy file &amp; print-queue managers in Python</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 📊 GitHub Analytics
+<!-- TECH ARSENAL (CATEGORIZED MATRIX) -->
+<h3><code>03 // TECH ARSENAL</code></h3>
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <b>Frontend &amp; UI</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css&perline=3" />
+    </td>
+    <td width="25%" valign="top">
+      <b>Backend &amp; APIs</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,flask,cs&perline=3" />
+    </td>
+    <td width="25%" valign="top">
+      <b>Databases &amp; Cloud</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite&perline=3" />
+    </td>
+    <td width="25%" valign="top">
+      <b>Tools &amp; DevOps</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&perline=3" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- FEATURED CASE STUDIES -->
+<h3><code>04 // SELECTED ENGINEERING WORK</code></h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌍 MRP Global Traders — Commercial Export Platform</h4>
+      <p>Architected a full-stack B2B trade portal with an admin dashboard, product catalog management, and client-side IndexedDB caching to minimize backend read latency.</p>
+      <p>
+        <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>Firebase</code> <code>Tailwind</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 Enterprise Marksheet &amp; Result Engine</h4>
+      <p>Engineered a bulk academic document pipeline featuring multi-DBF ingestion, SQLite staging caches, drag-and-drop JSON layout templates, and high-speed PDF generation.</p>
+      <p>
+        <code>Python</code> <code>C# .NET 8</code> <code>SQL Server</code> <code>ReportLab</code> <code>SQLite</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔍 TruthyfAI — Forensic Image Authenticity Classifier</h4>
+      <p>Trained a three-class deep learning model using CLIP ViT-B/32 transfer learning across real, manipulated, and diffusion-generated datasets to detect synthetic media.</p>
+      <p>
+        <code>Python</code> <code>PyTorch</code> <code>CLIP</code> <code>Hugging Face</code> <code>Colab</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 IBBU Portfolio AI &amp; Recommendation Systems</h4>
+      <p>Built a real-time portfolio conversational assistant alongside a content-based Anime Recommendation Engine powered by vectorization and cosine similarity.</p>
+      <p>
+        <code>Python</code> <code>FastAPI</code> <code>Scikit-Learn</code> <code>LLM APIs</code> <code>React</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>❤️ BloodConnect — Rapid Donor Coordination</h4>
+      <p>Mobile-first donor call-tracking and search platform synced with Google Sheets, featuring automated contact parsing and instant filtering for urgent requests.</p>
+      <p>
+        <code>Apps Script</code> <code>JavaScript</code> <code>Google Sheets API</code> <code>Responsive UI</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔐 Browser &amp; Security Micro-Utilities</h4>
+      <p>Suite of lightweight productivity and security tools, including a Shadow-DOM Chrome text-expander extension, entropy password generator, and strength analyzer.</p>
+      <p>
+        <code>Chrome Extensions</code> <code>Vanilla JS</code> <code>Shadow DOM</code> <code>Web Crypto</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- UNIFIED TELEMETRY & ANALYTICS -->
+<h3><code>05 // GITHUB TELEMETRY</code></h3>
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mohammadibbu&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Mohammadibbu&theme=tokyonight&hide_border=true"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadibbu&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohammadibbu&show_icons=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&border_color=1E293B&hide_rank=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Mohammadibbu&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border=1E293B" alt="GitHub Streak" />
+  <br/>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammadibbu&bg_color=0B1120&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=38BDF8&border_color=1E293B&custom_title=Contribution%20Pulse" alt="Contribution Graph" />
 </div>
 
 <br/>
 
-## 🏆 GitHub Trophies
+<!-- CREDENTIALS & EDUCATION -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><code>06 // EDUCATION</code></h3>
+      <ul>
+        <li><b>M.Sc. in Information Technology</b><br/><sub>University of Madras</sub></li>
+        <li><b>Bachelor of Computer Applications (BCA)</b><br/><sub>Apollo Arts and Science College</sub></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><code>07 // CERTIFICATIONS</code></h3>
+      <p>
+        <code>Cyber Security Essentials</code>
+        <code>UI/UX Fundamentals</code>
+        <code>Flask with Python</code>
+        <code>JavaScript Projects</code>
+        <code>HTML5</code>
+        <code>Microsoft Excel</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
+<br/>
+
+<!-- MINIMALIST FOOTER -->
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Mohammadibbu&theme=algolia&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
-<br/>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammadibbu&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
-<br/>
-
-## 🎯 What I'm Working On
-
-- 🚀 Building full-stack applications
-- 🤖 Exploring AI-powered web experiences
-- 📚 Improving backend architecture skills
-- 🌍 Contributing to open-source projects
-
-<br/>
-
-## 📚 Education
-
-| Degree | Institution |
-|---|---|
-| 🎓 M.Sc. Information Technology | University of Madras |
-| 🎓 Bachelor of Computer Applications | Apollo Arts and Science College |
-
-<br/>
-
-## 📜 Certifications
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask%20with%20Python-000000?style=flat-square&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript%20Projects-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![UI/UX](https://img.shields.io/badge/UI%2FUX%20Fundamentals-FF61F6?style=flat-square)
-![Cyber Security](https://img.shields.io/badge/Cyber%20Security%20Essentials-0f172a?style=flat-square)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-</div>
-
-<br/>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://ibbu-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge"/>
-</a>
-<a href="https://linkedin.com/in/muhamed-ibrahim-s-62994b243">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge"/>
-</a>
-<a href="https://github.com/Mohammadibbu">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge"/>
-</a>
-
-<br/><br/>
-
-💙 *"Code with purpose. Learn without limits. Build for impact."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,50:2563eb,100:06b6d4"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=80&section=footer&color=0:0B1120,50:1E293B,100:0B1120&text=Keep%20Building.%20Keep%20Learning.&fontSize=16&fontColor=38BDF8&fontAlignY=52" width="100%" />
 </div>
